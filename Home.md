@@ -1,1 +1,4 @@
-Welcome to the caesarnote wiki!
+Welcome to the Caesarnote wiki!
+
++ [MVP list](mvp-list)
++ [Schema](schema)
