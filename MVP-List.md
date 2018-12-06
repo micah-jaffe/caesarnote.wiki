@@ -29,4 +29,7 @@
 * Search
 * Auto-save
 * Splash page
+* Shortcuts
 * Interactive tutorial for new user or demo
+* Sorting
+* Trash folder for deleted notes
