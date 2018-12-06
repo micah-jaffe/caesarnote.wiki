@@ -3,9 +3,9 @@
 * Hosting on Heroku
 
 * Notes
-* * Adequate styling
-* * Smooth, bug-free navigation
-* * Adequate and appropriate seeds to demonstrate the feature
+  * Adequate styling
+  * Smooth, bug-free navigation
+  * Adequate and appropriate seeds to demonstrate the feature
 
 * Notebooks
 * * Adequate styling
