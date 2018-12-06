@@ -1,4 +1,4 @@
-Standard
+# Standard
 
 * New account creation, login, and guest/demo login
 * A production README
@@ -24,4 +24,4 @@ Standard
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
 
-Bonus
+# Bonus
