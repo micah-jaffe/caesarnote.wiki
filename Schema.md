@@ -43,7 +43,7 @@
 | tag_id             | integer       | not null, foreign key       |
 | created_at         | datetime      | not null                    |
 | updated_at         | datetime      | not null                    |
-* 'note_tags` is a joins table for the many-to-many relationship between `notes` and `tags`. A note can have zero or more tags. A tag can have zero or more notes (although typically will have at least one).
+* `note_tags` is a joins table for the many-to-many relationship between `notes` and `tags`. A note can have zero or more tags. A tag can have zero or more notes (although typically will have at least one).
 
 ## `tags`
 
