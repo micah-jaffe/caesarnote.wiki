@@ -1,1 +1,24 @@
-asdf
+* New account creation, login, and guest/demo login
+* A production README
+* Hosting on Heroku
+
+* Notes
+* * Adequate styling
+* * Smooth, bug-free navigation
+* * Adequate and appropriate seeds to demonstrate the feature
+
+* Notebooks
+* * Adequate styling
+* * Smooth, bug-free navigation
+* * Adequate and appropriate seeds to demonstrate the feature
+
+* Tags
+* * Adequate styling
+* * Smooth, bug-free navigation
+* * Adequate and appropriate seeds to demonstrate the feature
+
+* Rich-text editing
+* * Adequate styling
+* * Smooth, bug-free navigation
+* * Adequate and appropriate seeds to demonstrate the feature
+
