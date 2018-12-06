@@ -3,7 +3,7 @@
 ## `users`
 
 | column name        | data type     | details                     |
-| -------------      |:-------------:| ----------------------------|
+| -------------------|:-------------:| ----------------------------|
 | id                 | integer       | not null, primary key       |
 | username           | string        | not null, indexed, unique   |
 | email              | string        | not null, indexed, unique   |
@@ -26,10 +26,10 @@
 ## `notes`
 
 | column name        | data type     | details                     |
-| -------------      |:-------------:| ----------------------------|
+| -------------------|:-------------:| ----------------------------|
 | id                 | integer       | not null, primary key       |
-| name               | string        | not null, indexed, unique   |
+| title              | string        | indexed, default: 'Untitled |
 | created_at         | datetime      | not null                    |
 | updated_at         | datetime      | not null                    |
-| user_id            | integer       | not null, foreign key       |
-* `user_id` references `users` table
+| notebook_id        | integer       | not null, foreign key       |
+* `notebook_id` references `notebooks` table. All notes must belong to a notebook. `user_id` can be recovered via `notebook`.
