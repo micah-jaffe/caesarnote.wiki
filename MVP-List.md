@@ -29,6 +29,7 @@
 * Search
 * Auto-save
 * Splash page
+* Dark mode
 * Shortcuts
 * Interactive tutorial for new user or demo
 * Sorting
