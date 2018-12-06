@@ -1,4 +1,4 @@
-# Standard
+### Standard
 
 * New account creation, login, and guest/demo login
 * A production README
@@ -24,4 +24,9 @@
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
 
-# Bonus
+### Bonus
+* Note encryption
+* Search
+* Auto-save
+* Splash page
+* Interactive tutorial for new user or demo
