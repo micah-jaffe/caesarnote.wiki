@@ -17,11 +17,12 @@
 | column name        | data type     | details                     |
 | -------------------|:-------------:| ----------------------------|
 | id                 | integer       | not null, primary key       |
-| name               | string        | not null, indexed, unique   |
+| name               | string        | not null, indexed           |
 | created_at         | datetime      | not null                    |
 | updated_at         | datetime      | not null                    |
 | user_id            | integer       | not null, foreign key       |
 * `user_id` references `users` table
+* `name` index should be unique within user scope, i.e. index on `[name, user_id]`
 
 ## `notes`
 
@@ -50,6 +51,9 @@
 | column name        | data type     | details                     |
 | -------------------|:-------------:| ----------------------------|
 | id                 | integer       | not null, primary key       |
-| name               | string        | not null, indexed, unique   |
+| name               | string        | not null, indexed           |
+| user_id            | string        | not null, indexed           |
 | created_at         | datetime      | not null                    |
 | updated_at         | datetime      | not null                    |
+* `name` index should be unique within user scope, i.e. index on `[name, user_id]`
+
