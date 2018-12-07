@@ -15,13 +15,41 @@
         username: "julius",
         email: "julius@gmail.com",
         notebookIds: [90],
-        noteIds: [1],
+        noteIds: [1, 50],
         tagIds: [20, 21, 22]
       }
     }
-    notebooks:
-    notes:
-    tags:
+    notebooks: {
+      90: {
+        id: 90,
+        name: "Important Plans",
+        userId: 5,
+        noteIds: [1],
+        tagIds: [20]
+      },
+    notes: {
+      1: {
+        id: 1,
+        title: "Attack at dawn",
+        body: "One if by land, two if by sea"
+        userId: 5,
+        notebookId: 90,
+        noteTagIds: [101, 34, 70]
+      },
+    noteTags: {
+      101: {
+        id: 101,
+        noteId: 1,
+        tagId: 20
+      }
+    }
+    tags: {
+      20: {
+        id: 20,
+        name: "IMPORTANT",
+        noteTagIds: [101, 57]
+      },
+    }
   },
   ui: {
     loading: true/false
