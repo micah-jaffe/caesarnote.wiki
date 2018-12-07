@@ -6,17 +6,13 @@
         id: 5,
         username: "noteman",
         email: "noteman@gmail.com",
-        notebookIds: [1, 2],
-        noteIds: [5, 8, 9],
-        tagIds: [100]
+        notebookIds: [1, 2]
       },
       34: {
         id: 34,
         username: "julius",
         email: "julius@gmail.com",
-        notebookIds: [90],
-        noteIds: [1, 50],
-        tagIds: [20, 21, 22]
+        notebookIds: [90]
       }
     }
     notebooks: {
@@ -25,14 +21,12 @@
         name: "Important Plans",
         userId: 5,
         noteIds: [1],
-        tagIds: [20]
       },
     notes: {
       1: {
         id: 1,
         title: "Attack at dawn",
         body: "One if by land, two if by sea"
-        userId: 5,
         notebookId: 90,
         noteTagIds: [101, 34, 70]
       },
