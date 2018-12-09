@@ -1,20 +1,6 @@
 ```javascript
 {
   entities: {
-    users: {
-      5: {
-        id: 5,
-        username: "noteman",
-        email: "noteman@gmail.com",
-        notebookIds: [1, 2]
-      },
-      34: {
-        id: 34,
-        username: "julius",
-        email: "julius@gmail.com",
-        notebookIds: [90]
-      }
-    },
     notebooks: {
       90: {
         id: 90,
@@ -29,7 +15,6 @@
         title: "Attack at dawn",
         body: "One if by land, two if by sea"
         notebookId: 90,
-        noteTagIds: [101, 34, 70]
       }
     },
     noteTags: {
@@ -43,7 +28,6 @@
       20: {
         id: 20,
         name: "IMPORTANT",
-        noteTagIds: [101, 57]
       }
     }
   },
@@ -52,12 +36,18 @@
     theme: dark/light (bonus)
     modal: null/deleteNote/encryptNote (bonus)
     fullscreen: true/false
+    selectedNoteId: 5/null
   },
   errors: {
     login: ["Invalid credentials"]
   },
   session: {
-    currentUserId: 5
+    currentUserId: {
+      id: 5,
+      username: "noteman",
+      email: "noteman@gmail.com",
+      notebookIds: [1, 2]
+    }
   }
 }
 ```
