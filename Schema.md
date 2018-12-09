@@ -44,7 +44,7 @@
 | tag_id             | integer       | not null, foreign key       |
 | created_at         | datetime      | not null                    |
 | updated_at         | datetime      | not null                    |
-* `note_tags` is a joins table for the many-to-many relationship between `notes` and `tags`. A note can have zero or more tags. A tag can have zero or more notes (although typically will have at least one).
+* `note_tags` is a joins table for the many-to-many relationship between `notes` and `tags`. A note can have zero or more tags. A tag can have zero or more notes (although typically will have at least one). Tags should be unique with the scope of notes and vice-versa, so there should be an index on `[note_id, tag_id] unique`.
 
 ## `tags`
 
@@ -52,8 +52,6 @@
 | -------------------|:-------------:| ----------------------------|
 | id                 | integer       | not null, primary key       |
 | name               | string        | not null, indexed           |
-| user_id            | string        | not null, indexed           |
 | created_at         | datetime      | not null                    |
 | updated_at         | datetime      | not null                    |
-* `name` index should be unique within user scope, i.e. index on `[name, user_id]`
 
