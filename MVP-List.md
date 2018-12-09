@@ -1,13 +1,29 @@
 ### Standard
 
-* New account creation, login, and guest/demo login
-* A production README
-* Hosting on Heroku
+* **Authentication (2 days)**
+  * [ ] New account creation
+  * [ ] Login 
+  * [ ] Demo login
+  * [ ] Fully fleshed out redirections (frontend and backend) to only allow certain behaviors based on signed-in status
+  * [ ] Smooth and intuitive error rendering
+* **Notes** (2 days)
+  * [ ] User can create new notes by clicking on the New Note button in sidebar
+  * [ ] User can edit existing notes by clicking anywhere inside the title or body
+  * [ ] User can include rich text content in note body including the following (subject to time):
+    * [ ] Font name
+    * [ ] Font name
+    * [ ] Font name
+    * [ ] Font name
+    * [ ] Font name
+  * [ ] Adequate styling
+  * [ ] Smooth, bug-free navigation
+  * [ ] Adequate and appropriate seeds to demonstrate the feature
+* **A production README (0.5 days)**
+  * [ ] Good words
+  * [ ] Pretty pictures
+* **Hosting on Heroku**
+  * [ ] Dynos awake
 
-* Notes
-  * Adequate styling
-  * Smooth, bug-free navigation
-  * Adequate and appropriate seeds to demonstrate the feature
 
 * Notebooks
   * Adequate styling
