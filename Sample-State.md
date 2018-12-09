@@ -42,7 +42,7 @@
     login: ["Invalid credentials"]
   },
   session: {
-    currentUserId: {
+    currentUser: {
       id: 5,
       username: "noteman",
       email: "noteman@gmail.com",
