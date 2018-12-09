@@ -1,4 +1,4 @@
-Welcome to the Caesarnote wiki!
+Welcome to the Notify wiki!
 
 Check out the live app [here]().
 
