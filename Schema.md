@@ -34,7 +34,9 @@
 | created_at         | datetime      | not null                    |
 | updated_at         | datetime      | not null                    |
 | notebook_id        | integer       | not null, foreign key       |
-* `notebook_id` references `notebooks` table. All notes must belong to a notebook. `user_id` can be recovered via `notebook`.
+| user_id            | integer       | not null, foreign key       |
+* `notebook_id` references `notebooks` table. All notes must belong to a notebook. `user_id` references the `users` table.
+
 ## `note_tags`
 
 | column name        | data type     | details                     |
