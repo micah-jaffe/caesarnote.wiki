@@ -11,6 +11,12 @@
   * [ ] User can edit existing notes by clicking anywhere inside the title or body
   * [ ] User can include rich text content in note body including the following (subject to time):
     * [ ] Font name
+    * [ ] Font size
+    * [ ] Font color
+    * [ ] Bold
+    * [ ] Italics
+    * [ ] Font name
+    * [ ] Font name
     * [ ] Font name
     * [ ] Font name
     * [ ] Font name
