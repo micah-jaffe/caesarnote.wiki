@@ -29,7 +29,7 @@
 | column name        | data type     | details                     |
 | -------------------|:-------------:| ----------------------------|
 | id                 | integer       | not null, primary key       |
-| title              | string        | indexed, default: 'Untitled |
+| title              | string        | not null, default: 'Untitled, indexed |
 | body               | text          |                             |
 | created_at         | datetime      | not null                    |
 | updated_at         | datetime      | not null                    |
