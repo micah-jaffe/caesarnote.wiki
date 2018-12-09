@@ -17,7 +17,7 @@
 | column name        | data type     | details                     |
 | -------------------|:-------------:| ----------------------------|
 | id                 | integer       | not null, primary key       |
-| name               | string        | not null, default: 'Untitled', indexed |
+| name               | string        | not null, default: `Untitled`, indexed |
 | created_at         | datetime      | not null                    |
 | updated_at         | datetime      | not null                    |
 | user_id            | integer       | not null, foreign key       |
@@ -29,7 +29,7 @@
 | column name        | data type     | details                     |
 | -------------------|:-------------:| ----------------------------|
 | id                 | integer       | not null, primary key       |
-| title              | string        | not null, default: 'Untitled, indexed |
+| title              | string        | not null, default: `Untitled`, indexed |
 | body               | text          |                             |
 | created_at         | datetime      | not null                    |
 | updated_at         | datetime      | not null                    |
