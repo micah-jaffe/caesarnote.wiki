@@ -22,7 +22,7 @@
 | updated_at         | datetime      | not null                    |
 | user_id            | integer       | not null, foreign key       |
 * `user_id` references `users` table
-* `name` index should be unique within user scope, i.e. index on `[name, user_id]`
+* `name` index should be unique within user scope, i.e. index on `[name, user_id] unique`
 
 ## `notes`
 
