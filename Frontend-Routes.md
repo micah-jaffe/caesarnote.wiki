@@ -12,24 +12,19 @@
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/notes`
-  * `NotesIndex`
-    * `NotesIndexItem`
-  * `NoteForm`
-* `/notes/:noteId`
-  * `NoteForm`
-  * `TagForm`
-* `/notebooks`
-  * `NotebookIndex`
-    * `NotebookIndexItem`
-* `/notebooks/:notebookId/notes`
+* `/notebooks/:notebookId` (main app page)
   * `NotesIndex` -- filtered to only selected notebook
     * `NotesIndexItem`
   * `NoteForm` -- create new note in selected notebook
-* `/tags`
+    * `TagForm` -- create new tag for selected note
+* `/notebooks` (notebooks index page)
+  * `NotebookIndex`
+    * `NotebookIndexItem`
+* `/tags` (tags index page)
   * `TagsIndex`
     * `TagsIndexItem`
-* `/tag/:tagId/notes`
-  * `NotesIndex` -- filtered to only notes containing selected tag
+* `/notes` (post-MVP, for All Notes feature)
+  * `NotesIndex`
     * `NotesIndexItem`
-  * `NoteForm` -- create new note with selected tag
+  * `NoteForm`
+
