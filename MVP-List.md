@@ -1,3 +1,6 @@
+### Description
+A cloud-based note-taking app inspired by Evernote
+
 ### Standard
 
 1. **Hosting on Heroku**
